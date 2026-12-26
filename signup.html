@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#2b2b2b" />
+    <meta name="description" content="Create your NFT Marketplace account." />
+    <title>Create Account — NFT Marketplace</title>
+    <link rel="stylesheet" href="/src/css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  </head>
+  <body class="bg-night text-white antialiased">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="NFT Marketplace home"><span class="brand-mark">♜</span><span>NFT Marketplace</span></a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
+        <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+          <a href="index.html#marketplace">Marketplace</a><a href="index.html#rankings">Rankings</a><button type="button" class="nav-link wallet-trigger">Connect a wallet</button><a class="button button-primary nav-signup current-page" href="signup.html"><span aria-hidden="true">♙</span> Sign Up</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="signup-main">
+      <div class="signup-image"><img src="/images/create-account-space.jpg" alt="Two astronauts exploring a spacecraft above a planet" /></div>
+      <section class="signup-panel" aria-labelledby="signup-title">
+        <div class="signup-form-wrap">
+          <p class="eyebrow">Join the creative universe</p>
+          <h1 id="signup-title">Create Account</h1>
+          <p class="signup-intro">Welcome! Enter Your Details And Start Creating, Collecting And Selling NFTs.</p>
+          <form id="create-account-form" class="account-form" novalidate>
+            <label class="input-wrap"><span aria-hidden="true">♙</span><input id="username" name="username" type="text" placeholder="Username" autocomplete="username" required minlength="3" /></label>
+            <label class="input-wrap"><span aria-hidden="true">✉</span><input id="email" name="email" type="email" placeholder="Email Address" autocomplete="email" required /></label>
+            <label class="input-wrap"><span aria-hidden="true">♙</span><input id="password" name="password" type="password" placeholder="Password" autocomplete="new-password" required minlength="6" /></label>
+            <label class="input-wrap"><span aria-hidden="true">♙</span><input id="confirm-password" name="confirm-password" type="password" placeholder="Confirm Password" autocomplete="new-password" required minlength="6" /></label>
+            <button class="button button-primary create-account-button" type="submit">Create account</button>
+            <p class="form-feedback account-feedback" aria-live="polite"></p>
+          </form>
+          <p class="login-hint">Already have an account? <a href="#" class="login-demo-link">Log in</a></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer signup-footer">
+      <div class="container footer-grid">
+        <div class="footer-about"><a class="brand" href="index.html"><span class="brand-mark">♜</span><span>NFT Marketplace</span></a><p>NFT marketplace UI created with Anima for Figma.</p><p class="footer-small-heading">Join our community</p><div class="social-links"><a href="#" aria-label="Discord">◉</a><a href="#" aria-label="YouTube">▷</a><a href="#" aria-label="Twitter">𝕏</a><a href="#" aria-label="Instagram">◎</a></div></div>
+        <div class="footer-explore"><h3>Explore</h3><a href="index.html#marketplace">Marketplace</a><a href="index.html#rankings">Rankings</a><button type="button" class="nav-link wallet-trigger">Connect a wallet</button></div>
+        <div class="footer-digest"><h3>Join Our Weekly Digest</h3><p>Get exclusive promotions &amp; updates straight to your inbox.</p><form class="newsletter-form footer-newsletter" novalidate><label class="sr-only" for="footer-email">Your email address</label><input id="footer-email" type="email" placeholder="Enter your email here" required /><button class="button button-primary" type="submit">Subscribe</button></form><p class="form-feedback" aria-live="polite"></p></div>
+      </div>
+      <div class="container footer-bottom"><span>© NFT Market. Use this template freely.</span><span>Made for creators <b>✦</b></span></div>
+    </footer>
+
+    <div class="toast" role="status" aria-live="polite"></div>
+    <div class="modal-backdrop" id="wallet-modal" aria-hidden="true"><div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="wallet-title"><button class="modal-close" type="button" aria-label="Close">×</button><div class="modal-symbol">◈</div><h2 id="wallet-title">Connect your wallet</h2><p>This is a front-end demo. Wallet connection is not enabled in this student project.</p><button class="button button-primary modal-ok" type="button">Got it</button></div></div>
+    <script type="module" src="/src/js/script.js"></script>
+  </body>
+</html>

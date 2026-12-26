@@ -1,0 +1,220 @@
+{
+  "collections": [
+    {
+      "id": 1,
+      "name": "DSGN Animals",
+      "total_items": 1025,
+      "images": [
+        "/images/dsgn-animals.jpg",
+        "/images/avatar-2.jpg",
+        "/images/avatar-3.jpg"
+      ],
+      "creator_id": 6
+    },
+    {
+      "id": 2,
+      "name": "Magic Mushrooms",
+      "total_items": 1422,
+      "images": [
+        "/images/magic-mushrooms-art.jpg",
+        "/images/weekly-astronaut.jpg",
+        "/images/astrofiction.jpg"
+      ],
+      "creator_id": 7
+    },
+    {
+      "id": 3,
+      "name": "Disco Machines",
+      "total_items": 1605,
+      "images": [
+        "/images/space-walking.jpg",
+        "/images/avatar-4.jpg",
+        "/images/avatar-5.jpg"
+      ],
+      "creator_id": 8
+    }
+  ],
+  "creators": [
+    {
+      "id": 1,
+      "name": "Keepitreal",
+      "image": "/images/avatar-1.jpg",
+      "total_sales": 34.53,
+      "currency": "ETH"
+    },
+    {
+      "id": 2,
+      "name": "DigiLab",
+      "image": "/images/avatar-2.jpg",
+      "total_sales": 42.17,
+      "currency": "ETH"
+    },
+    {
+      "id": 3,
+      "name": "GravityOne",
+      "image": "/images/avatar-3.jpg",
+      "total_sales": 28.94,
+      "currency": "ETH"
+    },
+    {
+      "id": 4,
+      "name": "Juanie",
+      "image": "/images/avatar-4.jpg",
+      "total_sales": 51.63,
+      "currency": "ETH"
+    },
+    {
+      "id": 5,
+      "name": "BlueWhale",
+      "image": "/images/avatar-5.jpg",
+      "total_sales": 19.85,
+      "currency": "ETH"
+    },
+    {
+      "id": 6,
+      "name": "Mr Fox",
+      "image": "/images/avatar-6.jpg",
+      "total_sales": 47.32,
+      "currency": "ETH"
+    },
+    {
+      "id": 7,
+      "name": "Shroomie",
+      "image": "/images/avatar-1.jpg",
+      "total_sales": 63.71,
+      "currency": "ETH"
+    },
+    {
+      "id": 8,
+      "name": "Robotica",
+      "image": "/images/avatar-2.jpg",
+      "total_sales": 15.49,
+      "currency": "ETH"
+    },
+    {
+      "id": 9,
+      "name": "RustyRobot",
+      "image": "/images/avatar-3.jpg",
+      "total_sales": 38.56,
+      "currency": "ETH"
+    },
+    {
+      "id": 10,
+      "name": "Animakid",
+      "image": "/images/avatar-6.jpg",
+      "total_sales": 72.14,
+      "currency": "ETH"
+    },
+    {
+      "id": 11,
+      "name": "Dotgu",
+      "image": "/images/avatar-4.jpg",
+      "total_sales": 24.68,
+      "currency": "ETH"
+    },
+    {
+      "id": 12,
+      "name": "Ghiblier",
+      "image": "/images/avatar-5.jpg",
+      "total_sales": 56.92,
+      "currency": "ETH"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Art",
+      "image": "/images/astrofiction.jpg",
+      "icon": "✧"
+    },
+    {
+      "id": 2,
+      "name": "Collectibles",
+      "image": "/images/dsgn-animals.jpg",
+      "icon": "◈"
+    },
+    {
+      "id": 3,
+      "name": "Music",
+      "image": "/images/magic-mushrooms.jpg",
+      "icon": "♫"
+    },
+    {
+      "id": 4,
+      "name": "Photography",
+      "image": "/images/weekly-astronaut.jpg",
+      "icon": "◎"
+    },
+    {
+      "id": 5,
+      "name": "Video",
+      "image": "/images/space-walking.jpg",
+      "icon": "▣"
+    },
+    {
+      "id": 6,
+      "name": "Utility",
+      "image": "/images/life-on-edena.jpg",
+      "icon": "✣"
+    },
+    {
+      "id": 7,
+      "name": "Sport",
+      "image": "/images/distant-galaxy.jpg",
+      "icon": "◉"
+    },
+    {
+      "id": 8,
+      "name": "Virtual Worlds",
+      "image": "/images/create-account-space.jpg",
+      "icon": "◎"
+    }
+  ],
+  "nfts": [
+    {
+      "id": 1,
+      "name": "Distant Galaxy",
+      "image": "/images/distant-galaxy.jpg",
+      "creator_id": 3,
+      "category": "space",
+      "price": {
+        "amount": 1.63,
+        "currency": "ETH"
+      },
+      "highest_bid": {
+        "amount": 0.33,
+        "currency": "wETH"
+      }
+    },
+    {
+      "id": 2,
+      "name": "Life On Edena",
+      "image": "/images/life-on-edena.jpg",
+      "creator_id": 5,
+      "category": "space",
+      "price": {
+        "amount": 2.45,
+        "currency": "ETH"
+      },
+      "highest_bid": {
+        "amount": 0.45,
+        "currency": "wETH"
+      }
+    },
+    {
+      "id": 3,
+      "name": "AstroFiction",
+      "image": "/images/astrofiction.jpg",
+      "creator_id": 11,
+      "category": "portrait",
+      "price": {
+        "amount": 3.1,
+        "currency": "ETH"
+      },
+      "highest_bid": {
+        "amount": 1.25,
+        "currency": "wETH"
+      }
+    }
+  ]
+}
